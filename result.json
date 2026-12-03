@@ -1,0 +1,17 @@
+{
+  "matrix_dimension": 184756,
+  "matrix_nnz": 6505356,
+  "max_hermitian_error": 0.0,
+  "rayleigh_hartree": -9.632786584685281,
+  "independent_bond_energy_hartree": -9.632786584685222,
+  "residual_hartree": 4.918291816967292e-12,
+  "squared_norm": 0.9999999999999858,
+  "seconds": 1.4074719580239616,
+  "reported_upper_bound_hartree": -9.63278657,
+  "seed": 310177,
+  "control": "twisted two-spin exact spectrum and reversed-flux conjugation agree",
+  "python": "3.12.15",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "platform": "macOS-27.2.1-arm64-arm-64bit"
+}
