@@ -6,7 +6,7 @@ This reproducible baseline fixes a 20-spin frustrated cylinder with a nonzero sp
 
 ## Instance
 
-Let (x=0,1,2,3) be the open axis and (y=0,1,2,3,4) the periodic axis. The computational basis indexes the sites by (5x+y), with an up spin represented by a 1. Rows of `hamiltonian.json` give the site indices (i,j), exchange energy (J) in hartree, and periodic winding (w) for each directed bond. The chosen overall unit is (J_1=1) Eh. It specifies the energy scale of this model and is independent of a material. The pairs with offsets ((0,1),(1,0)) have (J_1); those with offsets ((1,1),(1,-1)) have (J_2=0.5) Eh. Edges that leave the open axis are omitted. The formula for the Hamiltonian is
+Let $x=0,1,2,3$ be the open axis and $y=0,1,2,3,4$ the periodic axis. The computational basis indexes the sites by $5x+y$, with an up spin represented by a 1. Rows of `hamiltonian.json` give the site indices $i,j$, exchange energy $J$ in hartree, and periodic winding $w$ for each directed bond. The chosen overall unit is $J_1=1$ Eh. It specifies the energy scale of this model and is independent of a material. The pairs with offsets $(0,1),(1,0)$ have $J_1$; those with offsets $(1,1),(1,-1)$ have $J_2=0.5$ Eh. Edges that leave the open axis are omitted. The formula for the Hamiltonian is
 
 ```math
 H=\sum_{(i,j,J,w)}J\left[S_i^zS_j^z+
@@ -14,9 +14,9 @@ H=\sum_{(i,j,J,w)}J\left[S_i^zS_j^z+
 \qquad \phi=\frac{\pi}{3}.
 ```
 
-Here (w=1) for (y=4	o0), (w=-1) for (y=0	o4), and (w=0) otherwise. This convention applies to diagonal bonds as well. Each physical pair occurs once. The full Hilbert space has dimension (2^{20}=1{,}048{,}576). The submitted state uses the invariant (S^z_{\rm total}=0) block, containing 184,756 basis states.
+Here $w=1$ for $y=4\to0$, $w=-1$ for $y=0\to4$, and $w=0$ otherwise. This convention applies to diagonal bonds as well. Each physical pair occurs once. The full Hilbert space has dimension $2^{20}=1{,}048{,}576$. The submitted state uses the invariant $S^z_{\rm total}=0$ block, containing 184,756 basis states.
 
-Frustrated square-lattice Heisenberg cylinders close to (J_2/J_1=0.5) are studied in finite-size DMRG, for example in [Wang and Sandvik](https://arxiv.org/abs/1702.08197). The odd circumference and spin twist in this benchmark provide a small complex-Hermitian test case with both competing exchanges. Its purpose is to verify phase handling at a periodic seam and provide a variational reference for spin-conserving simulators, quantum algorithms, or tensor-network methods on the same input. A comparison should use the same geometry, sign convention, basis, and energy units. No thermodynamic or quantum-advantage conclusion is claimed.
+Frustrated square-lattice Heisenberg cylinders close to $J_2/J_1=0.5$ are studied in finite-size DMRG, for example in [Wang and Sandvik](https://arxiv.org/abs/1702.08197). The odd circumference and spin twist in this benchmark provide a small complex-Hermitian test case with both competing exchanges. Its purpose is to verify phase handling at a periodic seam and provide a variational reference for spin-conserving simulators, quantum algorithms, or tensor-network methods on the same input. A comparison should use the same geometry, sign convention, basis, and energy units. No thermodynamic or quantum-advantage conclusion is claimed.
 
 ## Numerical method and checks
 
